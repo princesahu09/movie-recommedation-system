@@ -1,0 +1,642 @@
+[
+  {
+    "title": "Inception",
+    "description": "A skilled thief who enters people's dreams is given a mission to plant an idea in someone's mind."
+  },
+  {
+    "title": "Interstellar",
+    "description": "A team of astronauts travels through a wormhole in search of a new home for humanity."
+  },
+  {
+    "title": "The Dark Knight",
+    "description": "Batman faces a dangerous criminal mastermind named Joker, who brings chaos to Gotham City."
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "description": "A banker sentenced to life in prison forms an unexpected friendship and seeks freedom."
+  },
+  {
+    "title": "Avengers: Endgame",
+    "description": "The Avengers unite to reverse the devastating consequences of Thanos's actions and save the universe."
+  },
+  {
+    "title": "3 Idiots",
+    "description": "Three engineering students navigate college life, friendship, academic pressure, and the pursuit of their dreams."
+  },
+  {
+    "title": "Dangal",
+    "description": "A former wrestler trains his daughters to become successful wrestlers despite societal challenges."
+  },
+  {
+    "title": "Drishyam",
+    "description": "A family man goes to extraordinary lengths to protect his family after an unexpected incident."
+  },
+  {
+    "title": "KGF: Chapter 1",
+    "description": "A determined man rises from poverty and enters the dangerous world of gold mining and power struggles."
+  },
+  {
+    "title": "Bahubali: The Beginning",
+    "description": "A young man discovers his royal heritage and becomes involved in a struggle for justice and power."
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "description": "A banker imprisoned for a crime he did not commit builds an unexpected friendship and quietly plans his escape."
+  },
+  {
+    "title": "The Godfather",
+    "description": "The youngest son of a powerful crime family is drawn into the dangerous world of organized crime."
+  },
+  {
+    "title": "The Dark Knight",
+    "description": "A masked hero faces a chaotic criminal mastermind who tests the moral limits of Gotham City."
+  },
+  {
+    "title": "Pulp Fiction",
+    "description": "Several interconnected stories of criminals, violence, chance, and dark humor unfold across Los Angeles."
+  },
+  {
+    "title": "Forrest Gump",
+    "description": "A kind-hearted man experiences major moments in American history while remaining devoted to his childhood love."
+  },
+  {
+    "title": "Fight Club",
+    "description": "An unhappy office worker forms an underground fighting group that develops into something much more dangerous."
+  },
+  {
+    "title": "The Matrix",
+    "description": "A computer programmer discovers that reality is an artificial simulation controlled by intelligent machines."
+  },
+  {
+    "title": "Good Will Hunting",
+    "description": "A gifted but troubled young janitor receives guidance from a compassionate therapist."
+  },
+  {
+    "title": "Interstellar",
+    "description": "Explorers travel through space and time in search of a new home for humanity."
+  },
+  {
+    "title": "The Prestige",
+    "description": "Two rival magicians become obsessed with surpassing one another through increasingly dangerous illusions."
+  },
+  {
+    "title": "Gladiator",
+    "description": "A betrayed Roman general seeks justice after being forced into slavery and becoming a gladiator."
+  },
+  {
+    "title": "The Departed",
+    "description": "An undercover police officer and a criminal informant attempt to expose each other inside rival organizations."
+  },
+  {
+    "title": "Whiplash",
+    "description": "An ambitious jazz drummer faces relentless pressure from an uncompromising music instructor."
+  },
+  {
+    "title": "Parasite",
+    "description": "A struggling family gradually enters the household of a wealthy family, leading to unexpected consequences."
+  },
+  {
+    "title": "The Green Mile",
+    "description": "A prison guard develops a deep connection with a mysterious inmate who possesses extraordinary abilities."
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "description": "A young FBI trainee seeks help from an imprisoned criminal genius to catch a dangerous serial killer."
+  },
+  {
+    "title": "Saving Private Ryan",
+    "description": "A group of soldiers crosses war-torn France to rescue a paratrooper whose brothers have died in combat."
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "description": "A young hobbit begins a perilous journey to destroy a powerful ring before evil can reclaim it."
+  },
+  {
+    "title": "The Lord of the Rings: The Two Towers",
+    "description": "The members of a broken fellowship fight separate battles against an expanding dark army."
+  },
+  {
+    "title": "The Lord of the Rings: The Return of the King",
+    "description": "Heroes unite for a final battle while a small group attempts to destroy the source of evil."
+  },
+  {
+    "title": "Inception",
+    "description": "A skilled thief enters people's dreams to steal secrets and is offered a chance to erase his past."
+  },
+  {
+    "title": "Titanic",
+    "description": "Two people from different social classes fall in love during the doomed voyage of a famous ocean liner."
+  },
+  {
+    "title": "The Social Network",
+    "description": "The creation of a major social networking platform triggers friendship conflicts and legal battles."
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "description": "A stockbroker rises through fraud and excess while his reckless lifestyle attracts federal investigation."
+  },
+  {
+    "title": "Django Unchained",
+    "description": "A freed slave becomes a bounty hunter and searches for his wife in the American South."
+  },
+  {
+    "title": "The Truman Show",
+    "description": "A man slowly realizes that his entire life is being broadcast as a television program."
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "description": "A couple undergoes a procedure to erase painful memories of their relationship."
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "description": "A hotel concierge and his lobby boy become involved in a stolen painting and a family inheritance dispute."
+  },
+  {
+    "title": "The Pianist",
+    "description": "A Jewish pianist struggles to survive the destruction of Warsaw during World War II."
+  },
+  {
+    "title": "A Beautiful Mind",
+    "description": "A brilliant mathematician confronts personal challenges while pursuing groundbreaking academic work."
+  },
+  {
+    "title": "The Revenant",
+    "description": "A frontiersman survives a brutal attack and seeks revenge against the man who abandoned him."
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "description": "A warrior and a group of escaped prisoners flee across a desert pursued by a tyrannical ruler."
+  },
+  {
+    "title": "Arrival",
+    "description": "A linguist works to communicate with mysterious extraterrestrial visitors whose arrival changes humanity's understanding of time."
+  },
+  {
+    "title": "Blade Runner 2049",
+    "description": "A futuristic police officer uncovers a secret that threatens the balance between humans and artificial beings."
+  },
+  {
+    "title": "Ex Machina",
+    "description": "A programmer is invited to evaluate an advanced humanoid artificial intelligence in an isolated facility."
+  },
+  {
+    "title": "Her",
+    "description": "A lonely writer develops an emotional relationship with an advanced operating system."
+  },
+  {
+    "title": "Moon",
+    "description": "A worker stationed alone on the Moon begins questioning his identity and the purpose of his mission."
+  },
+  {
+    "title": "District 9",
+    "description": "An ordinary bureaucrat becomes involved in a conflict between humans and stranded extraterrestrial refugees."
+  },
+  {
+    "title": "Children of Men",
+    "description": "In a future where humanity has become infertile, a former activist protects a pregnant woman."
+  },
+  {
+    "title": "The Martian",
+    "description": "An astronaut stranded on Mars uses science and engineering to survive until a rescue mission can reach him."
+  },
+  {
+    "title": "Gravity",
+    "description": "Two astronauts struggle to survive after a disaster leaves them stranded in orbit."
+  },
+  {
+    "title": "Apollo 13",
+    "description": "Astronauts and engineers work together to bring a damaged spacecraft safely back to Earth."
+  },
+  {
+    "title": "Hidden Figures",
+    "description": "Three brilliant mathematicians help a space program succeed while confronting institutional discrimination."
+  },
+  {
+    "title": "The Imitation Game",
+    "description": "A mathematician leads a secret effort to break an enemy code during World War II."
+  },
+  {
+    "title": "The Theory of Everything",
+    "description": "A young physicist pursues scientific breakthroughs while navigating a life-changing medical diagnosis."
+  },
+  {
+    "title": "Steve Jobs",
+    "description": "A portrait of a technology entrepreneur unfolds through pivotal product launches and personal conflicts."
+  },
+  {
+    "title": "Moneyball",
+    "description": "A baseball manager uses statistical analysis to build a competitive team with limited resources."
+  },
+  {
+    "title": "The Big Short",
+    "description": "A group of investors predicts the housing market collapse and challenges the financial establishment."
+  },
+  {
+    "title": "Spotlight",
+    "description": "Investigative journalists uncover institutional abuse through persistent research and interviews."
+  },
+  {
+    "title": "All the President's Men",
+    "description": "Two reporters investigate a political scandal that reaches the highest levels of government."
+  },
+  {
+    "title": "The Insider",
+    "description": "A former tobacco executive and a television producer risk their careers to reveal corporate misconduct."
+  },
+  {
+    "title": "Erin Brockovich",
+    "description": "A determined legal assistant helps a small law firm investigate industrial pollution affecting a community."
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "description": "A struggling father works toward financial stability while caring for his young son."
+  },
+  {
+    "title": "Rocky",
+    "description": "An unknown boxer receives an unlikely opportunity to compete for a heavyweight championship."
+  },
+  {
+    "title": "Creed",
+    "description": "A young boxer seeks guidance from a retired champion while building his own legacy."
+  },
+  {
+    "title": "Million Dollar Baby",
+    "description": "A determined woman trains as a boxer under a reluctant and experienced coach."
+  },
+  {
+    "title": "The Fighter",
+    "description": "A boxer attempts to rebuild his career while dealing with family conflict and addiction."
+  },
+  {
+    "title": "Rush",
+    "description": "Two Formula One drivers develop a fierce rivalry shaped by contrasting personalities and racing styles."
+  },
+  {
+    "title": "Ford v Ferrari",
+    "description": "An automotive team builds a racing car to challenge a dominant competitor at Le Mans."
+  },
+  {
+    "title": "Senna",
+    "description": "A documentary explores the career, beliefs, and legacy of Formula One driver Ayrton Senna."
+  },
+  {
+    "title": "The Last Dance",
+    "description": "A documentary series follows a legendary basketball team and its pursuit of another championship."
+  },
+  {
+    "title": "Coach Carter",
+    "description": "A basketball coach emphasizes discipline, education, and responsibility among high school athletes."
+  },
+  {
+    "title": "Remember the Titans",
+    "description": "A newly integrated football team works through racial tension to develop unity and trust."
+  },
+  {
+    "title": "The Blind Side",
+    "description": "A teenager receives support from a family and discovers opportunities in football and education."
+  },
+  {
+    "title": "The Karate Kid",
+    "description": "A teenager learns martial arts and life lessons from a patient and unconventional mentor."
+  },
+  {
+    "title": "The Pursuit of Love",
+    "description": "A young woman navigates romance, independence, and social expectations in changing times."
+  },
+  {
+    "title": "Dead Poets Society",
+    "description": "An inspiring teacher encourages students to think independently and embrace their individual voices."
+  },
+  {
+    "title": "Good Morning, Vietnam",
+    "description": "A radio host brings humor and energy to military broadcasting during the Vietnam War."
+  },
+  {
+    "title": "The King's Speech",
+    "description": "A future king works with a speech therapist to overcome a debilitating stammer."
+  },
+  {
+    "title": "Darkest Hour",
+    "description": "A British leader faces immense pressure while deciding how to respond to wartime threats."
+  },
+  {
+    "title": "The Last Samurai",
+    "description": "An American soldier becomes immersed in the culture and conflict of nineteenth-century Japan."
+  },
+  {
+    "title": "Lawrence of Arabia",
+    "description": "A British officer becomes a central figure in an Arab revolt during World War I."
+  },
+  {
+    "title": "Schindler's List",
+    "description": "A businessman gradually risks his position and wealth to save Jewish lives during the Holocaust."
+  },
+  {
+    "title": "Life Is Beautiful",
+    "description": "A father uses imagination and humor to protect his son from the horrors of war."
+  },
+  {
+    "title": "The Boy in the Striped Pajamas",
+    "description": "A friendship between two children reveals the tragedy of prejudice and wartime persecution."
+  },
+  {
+    "title": "1917",
+    "description": "Two soldiers cross enemy territory to deliver a message that could save hundreds of lives."
+  },
+  {
+    "title": "Dunkirk",
+    "description": "Soldiers and civilians struggle to evacuate during a major World War II military crisis."
+  },
+  {
+    "title": "Hacksaw Ridge",
+    "description": "A conscientious objector serves as a medic and saves soldiers without carrying a weapon."
+  },
+  {
+    "title": "Black Hawk Down",
+    "description": "Military personnel attempt to survive and rescue comrades during a chaotic urban operation."
+  },
+  {
+    "title": "The Hurt Locker",
+    "description": "A bomb disposal team faces extreme danger and psychological pressure during wartime service."
+  },
+  {
+    "title": "Zero Dark Thirty",
+    "description": "An intelligence analyst participates in a long investigation to locate a major terrorist leader."
+  },
+  {
+    "title": "Argo",
+    "description": "A specialist creates a fictional film production to help rescue people trapped during a political crisis."
+  },
+  {
+    "title": "Sicario",
+    "description": "An idealistic law enforcement officer enters a morally complicated operation against a drug cartel."
+  },
+  {
+    "title": "Prisoners",
+    "description": "A desperate father takes matters into his own hands when his child disappears."
+  },
+  {
+    "title": "Zodiac",
+    "description": "Journalists and investigators become consumed by the search for an unidentified serial killer."
+  },
+  {
+    "title": "Gone Girl",
+    "description": "A man's life collapses under public suspicion after his wife mysteriously disappears."
+  },
+  {
+    "title": "Shutter Island",
+    "description": "A federal marshal investigates a disappearance at an isolated psychiatric facility."
+  },
+  {
+    "title": "Memento",
+    "description": "A man with severe short-term memory loss uses notes and tattoos to investigate a personal tragedy."
+  },
+  {
+    "title": "Se7en",
+    "description": "Two detectives pursue a murderer whose crimes are based on the seven deadly sins."
+  },
+  {
+    "title": "The Usual Suspects",
+    "description": "A group of criminals becomes entangled in a mysterious plot involving an elusive criminal figure."
+  },
+  {
+    "title": "Heat",
+    "description": "A dedicated detective and a professional thief develop mutual respect during a high-stakes conflict."
+  },
+  {
+    "title": "Casino",
+    "description": "A casino manager, a gangster, and a hustler become trapped in greed and betrayal."
+  },
+  {
+    "title": "Scarface",
+    "description": "An ambitious immigrant rises through a criminal empire while losing control of his life."
+  },
+  {
+    "title": "American Psycho",
+    "description": "A wealthy investment banker hides a disturbing double life beneath his polished public image."
+  },
+  {
+    "title": "No Country for Old Men",
+    "description": "A hunter discovers drug money and becomes pursued by a relentless and dangerous killer."
+  },
+  {
+    "title": "There Will Be Blood",
+    "description": "An ambitious oil prospector builds an empire while sacrificing relationships and morality."
+  },
+  {
+    "title": "The Master",
+    "description": "A troubled veteran becomes involved with a charismatic leader of a developing movement."
+  },
+  {
+    "title": "The Lighthouse",
+    "description": "Two lighthouse keepers experience escalating tension and psychological instability on a remote island."
+  },
+  {
+    "title": "The Witch",
+    "description": "A family living near an isolated forest confronts fear, suspicion, and supernatural forces."
+  },
+  {
+    "title": "Hereditary",
+    "description": "A family faces disturbing revelations after the death of its secretive grandmother."
+  },
+  {
+    "title": "Get Out",
+    "description": "A young man visits his girlfriend's family and uncovers a frightening hidden practice."
+  },
+  {
+    "title": "A Quiet Place",
+    "description": "A family survives in silence while creatures hunt anything that makes a sound."
+  },
+  {
+    "title": "The Conjuring",
+    "description": "Paranormal investigators help a family experiencing terrifying events in an old farmhouse."
+  },
+  {
+    "title": "It",
+    "description": "A group of children confronts a shape-shifting entity that preys on their fears."
+  },
+  {
+    "title": "The Exorcist",
+    "description": "A mother seeks help when her daughter appears to be affected by a terrifying supernatural presence."
+  },
+  {
+    "title": "The Shining",
+    "description": "A writer and his family face isolation and psychological terror at a remote mountain hotel."
+  },
+  {
+    "title": "Alien",
+    "description": "A spaceship crew encounters a deadly organism that begins hunting them one by one."
+  },
+  {
+    "title": "Aliens",
+    "description": "A survivor returns to a distant colony with a group of marines to confront an alien threat."
+  },
+  {
+    "title": "Terminator 2: Judgment Day",
+    "description": "A protector from the future defends a young target from an advanced killing machine."
+  },
+  {
+    "title": "Jurassic Park",
+    "description": "A theme park filled with cloned dinosaurs descends into chaos when security systems fail."
+  },
+  {
+    "title": "Jaws",
+    "description": "A coastal town struggles to confront a dangerous shark threatening its visitors."
+  },
+  {
+    "title": "Back to the Future",
+    "description": "A teenager travels into the past and must ensure his parents meet to preserve his future."
+  },
+  {
+    "title": "E.T. the Extra-Terrestrial",
+    "description": "A young boy helps a stranded alien find a way home while avoiding government agents."
+  },
+  {
+    "title": "Indiana Jones and the Raiders of the Lost Ark",
+    "description": "An archaeologist races against enemy forces to locate a powerful ancient artifact."
+  },
+  {
+    "title": "Star Wars: A New Hope",
+    "description": "A young farm boy joins rebels fighting an authoritarian space empire."
+  },
+  {
+    "title": "The Empire Strikes Back",
+    "description": "Heroes face major defeats while a young Jedi continues his training and confronts a powerful enemy."
+  },
+  {
+    "title": "Return of the Jedi",
+    "description": "The rebels launch a final effort to defeat the empire and rescue a captured friend."
+  },
+  {
+    "title": "Avatar",
+    "description": "A former marine becomes involved in the struggle between an indigenous population and a powerful corporation."
+  },
+  {
+    "title": "Black Panther",
+    "description": "A newly crowned king must defend his nation while confronting a challenger with a personal history."
+  },
+  {
+    "title": "Iron Man",
+    "description": "A wealthy inventor builds advanced armor and begins using his technology to protect others."
+  },
+  {
+    "title": "The Avengers",
+    "description": "A group of superheroes must overcome their differences to stop an alien invasion."
+  },
+  {
+    "title": "Captain America: The Winter Soldier",
+    "description": "A superhero uncovers a conspiracy within a major intelligence organization."
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "description": "A group of unlikely criminals joins forces to protect a powerful cosmic artifact."
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "description": "A teenager discovers his powers and meets heroes from alternate dimensions."
+  },
+  {
+    "title": "Doctor Strange",
+    "description": "A talented surgeon learns mystical arts after a life-changing injury ends his medical career."
+  },
+  {
+    "title": "Thor: Ragnarok",
+    "description": "A powerful hero must escape captivity and save his home from an apocalyptic threat."
+  },
+  {
+    "title": "Wonder Woman",
+    "description": "An Amazon warrior leaves her isolated island to help end a devastating global war."
+  },
+  {
+    "title": "Logan",
+    "description": "An aging mutant protects a mysterious child while confronting his violent past."
+  },
+  {
+    "title": "Joker",
+    "description": "A socially isolated man experiences a downward spiral that transforms him into a notorious criminal figure."
+  },
+  {
+    "title": "The Batman",
+    "description": "A young vigilante investigates corruption and a series of cryptic crimes in Gotham City."
+  },
+  {
+    "title": "Toy Story",
+    "description": "A group of toys faces uncertainty when a new space-themed toy becomes their owner's favorite."
+  },
+  {
+    "title": "Finding Nemo",
+    "description": "A cautious clownfish crosses the ocean to find his missing son."
+  },
+  {
+    "title": "WALL-E",
+    "description": "A lonely waste-collecting robot discovers a mission that could determine the future of humanity."
+  },
+  {
+    "title": "Up",
+    "description": "An elderly widower travels to South America in a floating house accompanied by an unexpected young passenger."
+  },
+  {
+    "title": "Inside Out",
+    "description": "The emotions inside a young girl's mind struggle to guide her through a major life change."
+  },
+  {
+    "title": "Coco",
+    "description": "A young musician enters the land of the dead and uncovers his family's forgotten history."
+  },
+  {
+    "title": "Ratatouille",
+    "description": "A talented rat dreams of becoming a chef and forms an unlikely partnership with a kitchen worker."
+  },
+  {
+    "title": "The Incredibles",
+    "description": "A family of superheroes returns to action while balancing ordinary family responsibilities."
+  },
+  {
+    "title": "How to Train Your Dragon",
+    "description": "A young Viking befriends a dragon and challenges his community's beliefs about the creatures."
+  },
+  {
+    "title": "Kung Fu Panda",
+    "description": "An unlikely panda trains in martial arts and discovers his potential as a legendary warrior."
+  },
+  {
+    "title": "The Lion King",
+    "description": "A young lion must overcome loss and reclaim his rightful place as king."
+  },
+  {
+    "title": "Spirited Away",
+    "description": "A young girl enters a mysterious spirit world and works to rescue her transformed parents."
+  },
+  {
+    "title": "My Neighbor Totoro",
+    "description": "Two sisters discover friendly forest spirits while adjusting to life in the countryside."
+  },
+  {
+    "title": "Princess Mononoke",
+    "description": "A young warrior becomes caught between industrial expansion and the forces of the natural world."
+  },
+  {
+    "title": "Your Name",
+    "description": "Two teenagers mysteriously exchange bodies and develop a bond across time and distance."
+  },
+  {
+    "title": "Weathering with You",
+    "description": "A runaway teenager meets a girl who appears capable of changing the weather."
+  },
+  {
+    "title": "The Wind Rises",
+    "description": "An aspiring aircraft designer pursues his dream while facing personal and historical challenges."
+  },
+  {
+    "title": "The Intouchables",
+    "description": "A wealthy quadriplegic man and his unconventional caregiver form an unexpected friendship."
+  },
+  {
+    "title": "Amélie",
+    "description": "A shy Parisian woman secretly improves the lives of people around her while searching for connection."
+  },
+  {
+    "title": "Cinema Paradiso",
+    "description": "A filmmaker remembers his childhood friendship with a projectionist and his love for cinema."
+  }
+]
